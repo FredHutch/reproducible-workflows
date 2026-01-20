@@ -1,5 +1,8 @@
 # Reproducible Workflows for Scientific Data Analysis
 
+> [!WARNING]
+> **The WDL workflows in this repository are outdated and no longer maintained.** For up-to-date WDL tools and workflows, please visit the [WILDS WDL Library](https://github.com/getwilds/wilds-wdl-library). If you need similar functionality, feel free to [request a new module](https://github.com/getwilds/wilds-wdl-library/issues/new).
+
 The goal of this repository is to collect a set of workflows that can be
 used for reproducible scientific data analysis. In general these workflows
 are designed to be run using Cromwell, although in principal this repo

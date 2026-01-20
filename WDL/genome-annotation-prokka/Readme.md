@@ -1,5 +1,8 @@
 # Prokka
 
+> [!WARNING]
+> **This WDL workflow is outdated and no longer maintained.** For up-to-date WDL tools and workflows, please visit the [WILDS WDL Library](https://github.com/getwilds/wilds-wdl-library). If you need similar functionality, feel free to [request a new module](https://github.com/getwilds/wilds-wdl-library/issues/new).
+
 ### Background
 
 Prokka is a commonly used tool for annotating microbial genomes, finding genes, etc.

@@ -1,5 +1,7 @@
 # Scatter over a batchFile but use a subWorkflow that has a scatter as well
 
+> [!WARNING]
+> **This WDL tool is outdated and no longer maintained.** For up-to-date WDL tools and workflows, please visit the [WILDS WDL Library](https://github.com/getwilds/wilds-wdl-library). If you need similar functionality, feel free to [request a new resource](https://github.com/getwilds/wilds-wdl-library/issues/new).
 
 The idea here is that one workflow submission would be intended to run one workflow on a arbitrary list of unique samples provided by a batchFile indicating the locations of the input data for each unique sample.  Then the workflow would scatter over each of those samples.  
 
